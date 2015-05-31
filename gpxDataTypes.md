@@ -17,11 +17,11 @@ This is the root element where all information is stored.
 |         | | | |
 | **_Content:_** |         | | |
 | **Name** | **Required** | **Type** | **Cardinality** |
-| metadata | false   |[Metadata](gpxDataTypes#Metadata.md) | 0…1 |
-| wpt     |false    | [Waypoint](gpxDataTypes#Waypoint.md) | 0…`*` |
-| rte     |false    | [Route](gpxDataTypes#Route.md) | 0…`*` |
-| trk     |false    | [Track](gpxDataTypes#Track.md) | 0…`*` |
-| extensions | false   | [Extensions](gpxDataTypes#Extensions.md) |0…1 |
+| metadata | false   |[Metadata](gpxDataTypes#Metadata) | 0…1 |
+| wpt     |false    | [Waypoint](gpxDataTypes#Waypoint) | 0…`*` |
+| rte     |false    | [Route](gpxDataTypes#Route) | 0…`*` |
+| trk     |false    | [Track](gpxDataTypes#Track) | 0…`*` |
+| extensions | false   | [Extensions](gpxDataTypes#Extensions) |0…1 |
 
 ## Metadata ##
 
@@ -36,13 +36,13 @@ Information about the GPX file, author, and copyright restrictions goes in the m
 | **Name** | **Required** | **Type** | **Cardinality** |
 | name    | false        | string | 0...1 |
 | desc    | false       | string | 0...1 |
-| author  | false        | [Person](gpxDataTypes#Person.md) | 0...1 |
-| copyright | false        | [Copyright](gpxDataTypes#Copyright.md) | 0...1 |
-| link   | false       | [Link](gpxDataTypes#Link.md) | 0...1 |
+| author  | false        | [Person](gpxDataTypes#Person) | 0...1 |
+| copyright | false        | [Copyright](gpxDataTypes#Copyright) | 0...1 |
+| link   | false       | [Link](gpxDataTypes#Link) | 0...1 |
 | time    | false        | datetime | 0...1 |
 | keywords | false       | string | 0...1 |
-| bounds | false       | [Bounds](gpxDataTypes#Bounds.md) | 0...1 |
-| extensions | false        | [Extensions](gpxDataTypes#Extensions.md) | 0...1 |
+| bounds | false       | [Bounds](gpxDataTypes#Bounds) | 0...1 |
+| extensions | false        | [Extensions](gpxDataTypes#Extensions) | 0...1 |
 
 ## Waypoint ##
 
@@ -66,7 +66,7 @@ Waypoint represents a point of interest, or named feature on a map.
 | cmt     | false       | string | 0...1 |
 | desc    | false       | string | 0...1 |
 | src    | false       | string | 0...1 |
-| link   | false       | [Link](gpxDataTypes#Link.md) | 0...1 |
+| link   | false       | [Link](gpxDataTypes#Link) | 0...1 |
 | sym     | false       | string | 0...1 |
 | type   | false       | string | 0...1 |
 | fix    | false       | enum: 'none' '2d' '3d' 'dgps' 'pps' | 0...1 |
@@ -76,7 +76,7 @@ Waypoint represents a point of interest, or named feature on a map.
 | pdop   | false       | decimal | 0...1 |
 | ageofdgpsdata | false       | decimal | 0...1 |
 | dgpsid | false       | integer (0 <= value <= 1023) | 0...1 |
-| extensions | false       | [Extensions](gpxDataTypes#Extensions.md) | 0...1 |
+| extensions | false       | [Extensions](gpxDataTypes#Extensions) | 0...1 |
 
 ## Route ##
 
@@ -93,11 +93,11 @@ Represents a route - an ordered list of waypoints representing a series of turn 
 | cmt    | false    | string | 0...1 |
 | desc    | false    | string | 0...1 |
 | src     | false     | string | 0...1 |
-| link    | false     | [Link](gpxDataTypes#Link.md) | 0...1 |
+| link    | false     | [Link](gpxDataTypes#Link) | 0...1 |
 | number  | false    | integer (value >= 0) | 0...1 |
 | type   | false    | string | 0...1 |
-| extensions | false    | [Extensions](gpxDataType#Extensions.md) | 0...1 |
-| rtept   | false    | [Waypoint](gpxDataType#Waypoint.md) | 0...`*`|
+| extensions | false    | [Extensions](gpxDataType#Extensions) | 0...1 |
+| rtept   | false    | [Waypoint](gpxDataType#Waypoint) | 0...`*`|
 
 ## Track ##
 
@@ -114,11 +114,11 @@ Represents a track - an ordered list of points describing a path.
 | cmt     | false    | string | 0...1 |
 | desc   | false    | string | 0...1 |
 | src     | false    | string | 0...1 |
-| link    | false    | [Link](gpxDataTypes#Link.md) | 0...1 |
+| link    | false    | [Link](gpxDataTypes#Link) | 0...1 |
 | number  | false    | integer (value >= 0) | 0...1 |
 | type    | false     | string | 0...1 |
-| extensions | false    | [Extensions](gpxDataTypes#Extensions.md) | 0...1 |
-| trkseg  | false     | [TrackSegment](gpxDataTypes#TrackSegment.md) | 0...`*` |
+| extensions | false    | [Extensions](gpxDataTypes#Extensions) | 0...1 |
+| trkseg  | false     | [TrackSegment](gpxDataTypes#TrackSegment) | 0...`*` |
 
 ## Extensions ##
 
@@ -135,8 +135,8 @@ A Track Segment holds a list of Track Points which are logically connected in or
 |         | | | |
 | **_Content:_** |                  | | |
 | **Name** | **Required**     | **Type** | **Cardinality** |
-| trkpt  | false            | [Waypoint](gpxDataTypes#Waypoint.md) | 0...`*` |
-| extensions | false           | [Extensions](gpxDataTypes#Extensions.md) | 0...1 |
+| trkpt  | false            | [Waypoint](gpxDataTypes#Waypoint) | 0...`*` |
+| extensions | false           | [Extensions](gpxDataTypes#Extensions) | 0...1 |
 
 ## Copyright ##
 
@@ -196,8 +196,8 @@ A person or organization.
 | **_Content:_** |            | | |
 | **Name** | **Required** | **Type** | **Cardinality** |
 | name    | false     | string | 0...1 |
-| email   | false     | [Email](gpxDataTypes#Email.md) | 0...1 |
-| link   | false     | [Link](gpxDataTypes#Link.md) | 0...1 |
+| email   | false     | [Email](gpxDataTypes#Email) | 0...1 |
+| link   | false     | [Link](gpxDataTypes#Link) | 0...1 |
 
 ## Point ##
 
@@ -227,7 +227,7 @@ An ordered sequence of points. (for polygons or polylines, e.g.)
 |         | | | |
 | **_Content:_** |                   | | |
 | **Name** | **Required**      | **Type** | **Cardinality** |
-| pt     | false            | [Point](gpxDataTypes#Point.md) | 0...`*` |
+| pt     | false            | [Point](gpxDataTypes#Point) | 0...`*` |
 
 ## Bounds ##
 
