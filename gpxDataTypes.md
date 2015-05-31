@@ -28,7 +28,7 @@ This is the root element where all information is stored.
 Information about the GPX file, author, and copyright restrictions goes in the metadata section. Providing rich, meaningful information about your GPX files allows others to search for and use your GPS data.
 
 | _Name:_ | **Metadata** || |
-|:--------|:-------------|:|:|
+|:--------|:-------------|:--|:---|
 |         | | | |
 | **_Attributes:_** | None         || |
 |         | | | |
@@ -49,7 +49,7 @@ Information about the GPX file, author, and copyright restrictions goes in the m
 Waypoint represents a point of interest, or named feature on a map.
 
 | _Name:_ | **Waypoint** || |
-|:--------|:-------------|:|:|
+|:--------|:-------------|:--|:--|
 |         | | | |
 | **_Attributes:_** |              | | |
 | **Name** | **Required** | **Type** | **Cardinality** |
@@ -83,7 +83,7 @@ Waypoint represents a point of interest, or named feature on a map.
 Represents a route - an ordered list of waypoints representing a series of turn points leading to a destination.
 
 | _Name:_ | **Route** || |
-|:--------|:----------|:|:|
+|:--------|:----------|:--|:--|
 |         | | | |
 | **_Attributes:_** | None      || |
 |         | | | |
@@ -104,7 +104,7 @@ Represents a route - an ordered list of waypoints representing a series of turn 
 Represents a track - an ordered list of points describing a path.
 
 | _Name:_ | **Track** || |
-|:--------|:----------|:|:|
+|:--------|:----------|:--|:--|
 |         | | | |
 | **_Attributes:_** | None      || |
 |         | | | |
@@ -129,7 +129,7 @@ This section can add extended GPX data by adding elements from another schema he
 A Track Segment holds a list of Track Points which are logically connected in order. To represent a single GPS track where GPS reception was lost, or the GPS receiver was turned off, start a new Track Segment for each continuous span of track data.
 
 | _Name:_ | **TrackSegment** || |
-|:--------|:-----------------|:|:|
+|:--------|:-----------------|:--|:--|
 |         | | | |
 | **_Attributes:_** | None             || |
 |         | | | |
@@ -143,7 +143,7 @@ A Track Segment holds a list of Track Points which are logically connected in or
 Information about the copyright holder and any license governing use of this file. By linking to an appropriate license, you may place your data into the public domain or grant additional usage rights.
 
 | _Name:_ | **Copyright** || |
-|:--------|:--------------|:|:|
+|:--------|:--------------|:--|:--|
 |         | | | |
 | **_Attributes:_** |               | | |
 | **Name** | **Required**  | **Type** | **Cardinality** |
@@ -159,7 +159,7 @@ Information about the copyright holder and any license governing use of this fil
 A link to an external resource (Web page, digital photo, video clip, etc) with additional information.
 
 | _Name:_ | **Link** || |
-|:--------|:---------|:|:|
+|:--------|:---------|:--|:--|
 |         | | | |
 | **_Attributes:_** |          | | |
 | **Name** | **Required** | **Type** | **Cardinality** |
@@ -175,7 +175,7 @@ A link to an external resource (Web page, digital photo, video clip, etc) with a
 An email address. Broken into two parts (id and domain) to help prevent email harvesting.
 
 | _Name:_ | **Email** || |
-|:--------|:----------|:|:|
+|:--------|:----------|:--|:--|
 |         | | | |
 | **_Attributes:_** |           | | |
 | **Name** | **Required** | **Type** | **Cardinality** |
@@ -189,7 +189,7 @@ An email address. Broken into two parts (id and domain) to help prevent email ha
 A person or organization.
 
 | _Name:_ | **Person** || |
-|:--------|:-----------|:|:|
+|:--------|:-----------|:--|:--|
 |         | | | |
 | **_Attributes:_** | None       || |
 |         | | | |
@@ -204,7 +204,7 @@ A person or organization.
 A geographic point with optional elevation and time. Available for use by other schemas.
 
 | _Name:_ | **Point** || |
-|:--------|:----------|:|:|
+|:--------|:----------|:--|:--|
 |         | | | |
 | **_Attributes:_** |           | | |
 | **Name** | **Required** | **Type** | **Cardinality** |
@@ -221,7 +221,7 @@ A geographic point with optional elevation and time. Available for use by other 
 An ordered sequence of points. (for polygons or polylines, e.g.)
 
 | _Name:_ | **PointSequence** || |
-|:--------|:------------------|:|:|
+|:--------|:------------------|:--|:--|
 |         | | | |
 | **_Attributes:_** | None              || |
 |         | | | |
@@ -234,7 +234,7 @@ An ordered sequence of points. (for polygons or polylines, e.g.)
 Two lat/lon pairs defining the extent of an element.
 
 | _Name:_ | **Bounds** || |
-|:--------|:-----------|:|:|
+|:--------|:-----------|:--|:--|
 |         | | | |
 | **_Attributes:_** |            | | |
 | **Name** | **Required** | **Type** | **Cardinality** |
