@@ -6,10 +6,10 @@ This page contains a complete description of all data types that supports the GP
 
 This is the root element where all information is stored.
 
-| _Name:_ | **Gpx** || |
-|:--------|:--------|:|:|
-| _Tag:_  | **gpx** || |
-|         | | | |
+| _Name:_ | **Gpx** | | |
+|:--------|:--------|:---|:---|
+| _Tag:_  | **gpx** | | |
+|         |         | | |
 | **_Attributes:_** |         | | |
 | **Name** | **Required** | **Type** | **Cardinality** |
 | version | true    | string | 1 |
